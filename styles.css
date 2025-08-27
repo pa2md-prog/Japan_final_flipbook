@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.topbar {
+  background: #222;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.flipbook-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#flipbook {
+  width: 90vw;
+  height: 90vh;
+  max-width: 1000px;
+  max-height: 700px;
+  margin: auto;
+}
